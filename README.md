@@ -26,5 +26,7 @@ to ensure data integrity.
 - MySQL Workbench
 
 ### Outcome
+<img width="1366" height="768" alt="Task2 png" src="https://github.com/user-attachments/assets/77c2e034-b144-4600-b104-2c50f875b805" />
+
 Learned proper schema design, data validation,
 and safe table modification techniques.
